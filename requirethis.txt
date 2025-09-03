@@ -1,0 +1,9 @@
+# Windows-compatible requirements (no Cairo needed)
+playwright==1.40.0
+beautifulsoup4==4.12.2
+requests==2.31.0
+reportlab==4.0.7
+pillow==10.1.0
+
+# Alternative Selenium version
+selenium==4.15.0
