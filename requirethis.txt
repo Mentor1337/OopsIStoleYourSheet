@@ -1,9 +1,14 @@
-# Windows-compatible requirements (no Cairo needed)
+# Windows-compatible requirements for Oops I Stole Your Sheet
+# Optimized for Python 3.11 (recommended)
 playwright==1.40.0
 beautifulsoup4==4.12.2
 requests==2.31.0
 reportlab==4.0.7
 pillow==10.1.0
+colorama==0.4.6
 
-# Alternative Selenium version
+# For building executable (Python 3.11 compatible)
+pyinstaller==6.3.0
+
+# Alternative Selenium version (not used in current implementation)
 selenium==4.15.0
